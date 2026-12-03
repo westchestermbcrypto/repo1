@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:12:31.981Z",
+  "generatedAt": "2026-12-03T11:49:41.840Z",
   "holders": [
     {
       "rank": 1,
@@ -41,18 +41,18 @@
       "rank": 5,
       "address": "0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
       "label": null,
-      "balanceXpl": 311816336.6481102,
-      "pctSupply": 3.11816337,
-      "txCount": 12964,
+      "balanceXpl": 306416336.6479,
+      "pctSupply": 3.06416337,
+      "txCount": 12965,
       "explorerUrl": "https://plasmascan.to/address/0xf2b1925c89d253b3103a6b6694681ef9f9864f4f"
     },
     {
       "rank": 6,
       "address": "0x6100e367285b01f48d07953803a2d8dca5d19873",
       "label": "Plasma: WXPL Token",
-      "balanceXpl": 294227949.5620022,
-      "pctSupply": 2.9422795,
-      "txCount": 221467,
+      "balanceXpl": 295861801.06996465,
+      "pctSupply": 2.95861801,
+      "txCount": 221677,
       "explorerUrl": "https://plasmascan.to/address/0x6100e367285b01f48d07953803a2d8dca5d19873"
     },
     {
@@ -68,8 +68,8 @@
       "rank": 8,
       "address": "0x405fbc9004d857903bfd6b3357792d71a50726b0",
       "label": "LayerZero: Plasma Native OFT Adapter",
-      "balanceXpl": 262112283.631054,
-      "pctSupply": 2.62112284,
+      "balanceXpl": 262074405.287064,
+      "pctSupply": 2.62074405,
       "txCount": 5679,
       "explorerUrl": "https://plasmascan.to/address/0x405fbc9004d857903bfd6b3357792d71a50726b0"
     },
@@ -84,30 +84,30 @@
     },
     {
       "rank": 10,
-      "address": "0x8e88826f42a0f5f199a9c91c3798c626326730b4",
-      "label": "Unit: Native Chain Treasury",
-      "balanceXpl": 155502773.62252215,
-      "pctSupply": 1.55502774,
-      "txCount": 29794,
-      "explorerUrl": "https://plasmascan.to/address/0x8e88826f42a0f5f199a9c91c3798c626326730b4"
+      "address": "0xee5b5b923ffce93a870b3104b7ca09c3db80047a",
+      "label": "Bybit: Hot Wallet 4",
+      "balanceXpl": 178999989.999979,
+      "pctSupply": 1.7899999,
+      "txCount": 6,
+      "explorerUrl": "https://plasmascan.to/address/0xee5b5b923ffce93a870b3104b7ca09c3db80047a"
     },
     {
       "rank": 11,
-      "address": "0x7719c4974221ac2ea9463766488e1742e467ce8c",
-      "label": null,
-      "balanceXpl": 153008963.6441849,
-      "pctSupply": 1.53008964,
-      "txCount": 181,
-      "explorerUrl": "https://plasmascan.to/address/0x7719c4974221ac2ea9463766488e1742e467ce8c"
+      "address": "0x8e88826f42a0f5f199a9c91c3798c626326730b4",
+      "label": "Unit: Native Chain Treasury",
+      "balanceXpl": 153892349.62277645,
+      "pctSupply": 1.5389235,
+      "txCount": 29796,
+      "explorerUrl": "https://plasmascan.to/address/0x8e88826f42a0f5f199a9c91c3798c626326730b4"
     },
     {
       "rank": 12,
-      "address": "0xee5b5b923ffce93a870b3104b7ca09c3db80047a",
-      "label": "Bybit: Hot Wallet 4",
-      "balanceXpl": 148999989.999979,
-      "pctSupply": 1.4899999,
-      "txCount": 4,
-      "explorerUrl": "https://plasmascan.to/address/0xee5b5b923ffce93a870b3104b7ca09c3db80047a"
+      "address": "0x7719c4974221ac2ea9463766488e1742e467ce8c",
+      "label": null,
+      "balanceXpl": 143941773.09332487,
+      "pctSupply": 1.43941773,
+      "txCount": 183,
+      "explorerUrl": "https://plasmascan.to/address/0x7719c4974221ac2ea9463766488e1742e467ce8c"
     },
     {
       "rank": 13,
@@ -131,9 +131,9 @@
       "rank": 15,
       "address": "0x21f3601d0ba3ff66f77fa3728818febf9d5654f6",
       "label": null,
-      "balanceXpl": 109774868.45435178,
-      "pctSupply": 1.09774868,
-      "txCount": 122,
+      "balanceXpl": 111480673.2127233,
+      "pctSupply": 1.11480673,
+      "txCount": 127,
       "explorerUrl": "https://plasmascan.to/address/0x21f3601d0ba3ff66f77fa3728818febf9d5654f6"
     }
   ]
