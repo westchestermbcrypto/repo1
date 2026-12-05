@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:55:13.744Z",
+  "generatedAt": "2026-12-05T21:38:21.347Z",
   "holders": [
     {
       "rank": 1,
@@ -32,27 +32,27 @@
       "rank": 4,
       "address": "0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
       "label": null,
-      "balanceXpl": 336300711.93920845,
-      "pctSupply": 3.36300712,
-      "txCount": 13125,
+      "balanceXpl": 351958994.9335836,
+      "pctSupply": 3.51958995,
+      "txCount": 13270,
       "explorerUrl": "https://plasmascan.to/address/0xf2b1925c89d253b3103a6b6694681ef9f9864f4f"
     },
     {
       "rank": 5,
       "address": "0x6100e367285b01f48d07953803a2d8dca5d19873",
       "label": "Plasma: WXPL Token",
-      "balanceXpl": 304994980.2587121,
-      "pctSupply": 3.0499498,
-      "txCount": 222207,
+      "balanceXpl": 302351442.20796657,
+      "pctSupply": 3.02351442,
+      "txCount": 222283,
       "explorerUrl": "https://plasmascan.to/address/0x6100e367285b01f48d07953803a2d8dca5d19873"
     },
     {
       "rank": 6,
       "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
       "label": "Binance 28",
-      "balanceXpl": 304945724.1809971,
-      "pctSupply": 3.04945724,
-      "txCount": 56,
+      "balanceXpl": 274945724.18099695,
+      "pctSupply": 2.74945724,
+      "txCount": 61,
       "explorerUrl": "https://plasmascan.to/address/0x5a52e96bacdabb82fd05763e25335261b270efcb"
     },
     {
@@ -84,15 +84,24 @@
     },
     {
       "rank": 10,
-      "address": "0x8e88826f42a0f5f199a9c91c3798c626326730b4",
-      "label": "Unit: Native Chain Treasury",
-      "balanceXpl": 154933164.55796626,
-      "pctSupply": 1.54933165,
-      "txCount": 29822,
-      "explorerUrl": "https://plasmascan.to/address/0x8e88826f42a0f5f199a9c91c3798c626326730b4"
+      "address": "0xda7fee39c52f0873e5881813da860f07c991441e",
+      "label": null,
+      "balanceXpl": 155161420.6499981,
+      "pctSupply": 1.55161421,
+      "txCount": 18,
+      "explorerUrl": "https://plasmascan.to/address/0xda7fee39c52f0873e5881813da860f07c991441e"
     },
     {
       "rank": 11,
+      "address": "0x8e88826f42a0f5f199a9c91c3798c626326730b4",
+      "label": "Unit: Native Chain Treasury",
+      "balanceXpl": 154732826.26866212,
+      "pctSupply": 1.54732826,
+      "txCount": 29824,
+      "explorerUrl": "https://plasmascan.to/address/0x8e88826f42a0f5f199a9c91c3798c626326730b4"
+    },
+    {
+      "rank": 12,
       "address": "0x7719c4974221ac2ea9463766488e1742e467ce8c",
       "label": null,
       "balanceXpl": 142425685.91182488,
@@ -101,22 +110,13 @@
       "explorerUrl": "https://plasmascan.to/address/0x7719c4974221ac2ea9463766488e1742e467ce8c"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "address": "0x7e52d521d24c04cb36c70130d92a2c1571e0b5a8",
       "label": null,
       "balanceXpl": 117129400.4,
       "pctSupply": 1.171294,
       "txCount": 8,
       "explorerUrl": "https://plasmascan.to/address/0x7e52d521d24c04cb36c70130d92a2c1571e0b5a8"
-    },
-    {
-      "rank": 13,
-      "address": "0xda7fee39c52f0873e5881813da860f07c991441e",
-      "label": null,
-      "balanceXpl": 112244754,
-      "pctSupply": 1.12244754,
-      "txCount": 14,
-      "explorerUrl": "https://plasmascan.to/address/0xda7fee39c52f0873e5881813da860f07c991441e"
     },
     {
       "rank": 14,
