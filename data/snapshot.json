@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T10:03:36.199Z",
+  "generatedAt": "2026-12-07T23:54:55.359Z",
   "market": {
-    "priceUsd": 0.02414433,
-    "marketCapUsd": 120562838,
-    "volume24hUsd": 73893484,
-    "change1hPct": -0.2723,
-    "change24hPct": 0.37719,
-    "change7dPct": -46.8093
+    "priceUsd": 0.02615206,
+    "marketCapUsd": 130511309,
+    "volume24hUsd": 74882446,
+    "change1hPct": 1.1467,
+    "change24hPct": 12.61111,
+    "change7dPct": -41.5058
   },
   "holders": [
     {
@@ -43,21 +43,21 @@
       "rank": 4,
       "address": "0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
       "label": null,
-      "balanceXpl": 400402196.6781506,
-      "pctSupply": 4.00402197,
-      "txCount": 13630,
+      "balanceXpl": 375442563.7492154,
+      "pctSupply": 3.75442564,
+      "txCount": 13656,
       "explorerUrl": "https://plasmascan.to/address/0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
-      "deltaXpl": 10312245.723807275
+      "deltaXpl": -24959632.92893517
     },
     {
       "rank": 5,
       "address": "0x6100e367285b01f48d07953803a2d8dca5d19873",
       "label": "Plasma: WXPL Token",
-      "balanceXpl": 303304812.00895983,
-      "pctSupply": 3.03304812,
-      "txCount": 222757,
+      "balanceXpl": 302096315.0712342,
+      "pctSupply": 3.02096315,
+      "txCount": 222970,
       "explorerUrl": "https://plasmascan.to/address/0x6100e367285b01f48d07953803a2d8dca5d19873",
-      "deltaXpl": -322676.8555634618
+      "deltaXpl": -1208496.9377256036
     },
     {
       "rank": 6,
@@ -73,21 +73,21 @@
       "rank": 7,
       "address": "0x405fbc9004d857903bfd6b3357792d71a50726b0",
       "label": "LayerZero: Plasma Native OFT Adapter",
-      "balanceXpl": 262074405.287064,
-      "pctSupply": 2.62074405,
+      "balanceXpl": 261921851.807288,
+      "pctSupply": 2.61921852,
       "txCount": 5679,
       "explorerUrl": "https://plasmascan.to/address/0x405fbc9004d857903bfd6b3357792d71a50726b0",
-      "deltaXpl": 0
+      "deltaXpl": -152553.47977599502
     },
     {
       "rank": 8,
       "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
       "label": "Binance 28",
-      "balanceXpl": 234945724.1809969,
+      "balanceXpl": 234945724.18099532,
       "pctSupply": 2.34945724,
-      "txCount": 62,
+      "txCount": 65,
       "explorerUrl": "https://plasmascan.to/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
-      "deltaXpl": -40000000.00000006
+      "deltaXpl": -0.0000015795230865478516
     },
     {
       "rank": 9,
@@ -103,11 +103,11 @@
       "rank": 10,
       "address": "0x8e88826f42a0f5f199a9c91c3798c626326730b4",
       "label": "Unit: Native Chain Treasury",
-      "balanceXpl": 157232569.73574463,
-      "pctSupply": 1.5723257,
-      "txCount": 29841,
+      "balanceXpl": 156173716.9487395,
+      "pctSupply": 1.56173717,
+      "txCount": 29850,
       "explorerUrl": "https://plasmascan.to/address/0x8e88826f42a0f5f199a9c91c3798c626326730b4",
-      "deltaXpl": 0
+      "deltaXpl": -1058852.7870051265
     },
     {
       "rank": 11,
@@ -121,16 +121,6 @@
     },
     {
       "rank": 12,
-      "address": "0x7719c4974221ac2ea9463766488e1742e467ce8c",
-      "label": null,
-      "balanceXpl": 135813896.43445888,
-      "pctSupply": 1.35813896,
-      "txCount": 208,
-      "explorerUrl": "https://plasmascan.to/address/0x7719c4974221ac2ea9463766488e1742e467ce8c",
-      "deltaXpl": 18949543.325930998
-    },
-    {
-      "rank": 13,
       "address": "0x7e52d521d24c04cb36c70130d92a2c1571e0b5a8",
       "label": null,
       "balanceXpl": 117129400.4,
@@ -138,6 +128,16 @@
       "txCount": 8,
       "explorerUrl": "https://plasmascan.to/address/0x7e52d521d24c04cb36c70130d92a2c1571e0b5a8",
       "deltaXpl": 0
+    },
+    {
+      "rank": 13,
+      "address": "0x7719c4974221ac2ea9463766488e1742e467ce8c",
+      "label": null,
+      "balanceXpl": 109693082.72639889,
+      "pctSupply": 1.09693083,
+      "txCount": 210,
+      "explorerUrl": "https://plasmascan.to/address/0x7719c4974221ac2ea9463766488e1742e467ce8c",
+      "deltaXpl": -26120813.708059996
     },
     {
       "rank": 14,
@@ -160,7 +160,7 @@
       "deltaXpl": 0
     }
   ],
-  "holderDeltaPct": -0.17940907152576327,
+  "holderDeltaPct": -0.8693424702806075,
   "largeTransfers": [],
   "rewardCandidates": [],
   "unlockEvents": [
@@ -187,13 +187,14 @@
   ],
   "signal": {
     "bias": "neutral",
-    "score": 0,
+    "score": -0.5,
     "netExchangeFlowXpl": 0,
     "notes": [
-      "No labeled exchange flow detected in the scanned window."
+      "No labeled exchange flow detected in the scanned window.",
+      "Top-15 holder combined balance is down -0.87% vs. the prior snapshot -- whales distributing."
     ],
-    "priceUsd": 0.02414433
+    "priceUsd": 0.02615206
   },
   "thresholdXpl": 250000,
-  "scannedTxCount": 292
+  "scannedTxCount": 293
 }
