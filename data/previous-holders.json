@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:54:55.359Z",
+  "generatedAt": "2026-12-08T08:58:20.396Z",
   "holders": [
     {
       "rank": 1,
@@ -32,18 +32,18 @@
       "rank": 4,
       "address": "0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
       "label": null,
-      "balanceXpl": 375442563.7492154,
-      "pctSupply": 3.75442564,
-      "txCount": 13656,
+      "balanceXpl": 364442563.74898446,
+      "pctSupply": 3.64442564,
+      "txCount": 13658,
       "explorerUrl": "https://plasmascan.to/address/0xf2b1925c89d253b3103a6b6694681ef9f9864f4f"
     },
     {
       "rank": 5,
       "address": "0x6100e367285b01f48d07953803a2d8dca5d19873",
       "label": "Plasma: WXPL Token",
-      "balanceXpl": 302096315.0712342,
-      "pctSupply": 3.02096315,
-      "txCount": 222970,
+      "balanceXpl": 302385052.3682568,
+      "pctSupply": 3.02385052,
+      "txCount": 222989,
       "explorerUrl": "https://plasmascan.to/address/0x6100e367285b01f48d07953803a2d8dca5d19873"
     },
     {
@@ -86,9 +86,9 @@
       "rank": 10,
       "address": "0x8e88826f42a0f5f199a9c91c3798c626326730b4",
       "label": "Unit: Native Chain Treasury",
-      "balanceXpl": 156173716.9487395,
-      "pctSupply": 1.56173717,
-      "txCount": 29850,
+      "balanceXpl": 156175299.69372147,
+      "pctSupply": 1.561753,
+      "txCount": 29851,
       "explorerUrl": "https://plasmascan.to/address/0x8e88826f42a0f5f199a9c91c3798c626326730b4"
     },
     {
@@ -102,21 +102,21 @@
     },
     {
       "rank": 12,
+      "address": "0x7719c4974221ac2ea9463766488e1742e467ce8c",
+      "label": null,
+      "balanceXpl": 136013328.73071688,
+      "pctSupply": 1.36013329,
+      "txCount": 213,
+      "explorerUrl": "https://plasmascan.to/address/0x7719c4974221ac2ea9463766488e1742e467ce8c"
+    },
+    {
+      "rank": 13,
       "address": "0x7e52d521d24c04cb36c70130d92a2c1571e0b5a8",
       "label": null,
       "balanceXpl": 117129400.4,
       "pctSupply": 1.171294,
       "txCount": 8,
       "explorerUrl": "https://plasmascan.to/address/0x7e52d521d24c04cb36c70130d92a2c1571e0b5a8"
-    },
-    {
-      "rank": 13,
-      "address": "0x7719c4974221ac2ea9463766488e1742e467ce8c",
-      "label": null,
-      "balanceXpl": 109693082.72639889,
-      "pctSupply": 1.09693083,
-      "txCount": 210,
-      "explorerUrl": "https://plasmascan.to/address/0x7719c4974221ac2ea9463766488e1742e467ce8c"
     },
     {
       "rank": 14,
