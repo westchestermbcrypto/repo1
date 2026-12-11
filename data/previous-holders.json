@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T02:09:41.373Z",
+  "generatedAt": "2026-12-11T18:26:36.165Z",
   "holders": [
     {
       "rank": 1,
@@ -32,18 +32,18 @@
       "rank": 4,
       "address": "0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
       "label": null,
-      "balanceXpl": 389928219.4168532,
-      "pctSupply": 3.89928219,
-      "txCount": 13797,
+      "balanceXpl": 421841474.1826127,
+      "pctSupply": 4.21841474,
+      "txCount": 13937,
       "explorerUrl": "https://plasmascan.to/address/0xf2b1925c89d253b3103a6b6694681ef9f9864f4f"
     },
     {
       "rank": 5,
       "address": "0x6100e367285b01f48d07953803a2d8dca5d19873",
       "label": "Plasma: WXPL Token",
-      "balanceXpl": 319090238.9636633,
-      "pctSupply": 3.19090239,
-      "txCount": 223455,
+      "balanceXpl": 318502094.07240415,
+      "pctSupply": 3.18502094,
+      "txCount": 223543,
       "explorerUrl": "https://plasmascan.to/address/0x6100e367285b01f48d07953803a2d8dca5d19873"
     },
     {
