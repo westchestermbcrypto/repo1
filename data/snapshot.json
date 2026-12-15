@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T23:51:42.121Z",
+  "generatedAt": "2026-12-15T17:33:39.043Z",
   "market": {
-    "priceUsd": 0.02456838,
-    "marketCapUsd": 122583552,
-    "volume24hUsd": 43417777,
-    "change1hPct": -1.9639,
-    "change24hPct": -6.60171,
-    "change7dPct": -6.6638
+    "priceUsd": 0.02333873,
+    "marketCapUsd": 116419105,
+    "volume24hUsd": 37291937,
+    "change1hPct": -1.0242,
+    "change24hPct": -11.97063,
+    "change7dPct": -5.1463
   },
   "holders": [
     {
@@ -43,21 +43,21 @@
       "rank": 4,
       "address": "0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
       "label": null,
-      "balanceXpl": 388042591.2311465,
-      "pctSupply": 3.88042591,
-      "txCount": 13976,
+      "balanceXpl": 384473595.2690972,
+      "pctSupply": 3.84473595,
+      "txCount": 14004,
       "explorerUrl": "https://plasmascan.to/address/0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
-      "deltaXpl": -3532694.404218018
+      "deltaXpl": -3568995.9620493054
     },
     {
       "rank": 5,
       "address": "0x6100e367285b01f48d07953803a2d8dca5d19873",
       "label": "Plasma: WXPL Token",
-      "balanceXpl": 321601167.1589851,
-      "pctSupply": 3.21601167,
-      "txCount": 223975,
+      "balanceXpl": 321942201.4475215,
+      "pctSupply": 3.21942201,
+      "txCount": 224053,
       "explorerUrl": "https://plasmascan.to/address/0x6100e367285b01f48d07953803a2d8dca5d19873",
-      "deltaXpl": 1728884.2752761245
+      "deltaXpl": 341034.2885364294
     },
     {
       "rank": 6,
@@ -83,11 +83,11 @@
       "rank": 8,
       "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
       "label": "Binance 28",
-      "balanceXpl": 234945724.18094093,
+      "balanceXpl": 234945724.18094006,
       "pctSupply": 2.34945724,
-      "txCount": 77,
+      "txCount": 79,
       "explorerUrl": "https://plasmascan.to/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
-      "deltaXpl": 0
+      "deltaXpl": -8.642673492431641e-7
     },
     {
       "rank": 9,
@@ -103,11 +103,11 @@
       "rank": 10,
       "address": "0x8e88826f42a0f5f199a9c91c3798c626326730b4",
       "label": "Unit: Native Chain Treasury",
-      "balanceXpl": 162292648.4771504,
-      "pctSupply": 1.62292648,
-      "txCount": 29929,
+      "balanceXpl": 162237756.79503655,
+      "pctSupply": 1.62237757,
+      "txCount": 29932,
       "explorerUrl": "https://plasmascan.to/address/0x8e88826f42a0f5f199a9c91c3798c626326730b4",
-      "deltaXpl": 1241374.8669834733
+      "deltaXpl": -54891.68211385608
     },
     {
       "rank": 11,
@@ -131,6 +131,16 @@
     },
     {
       "rank": 13,
+      "address": "0x7719c4974221ac2ea9463766488e1742e467ce8c",
+      "label": null,
+      "balanceXpl": 112705372.61138488,
+      "pctSupply": 1.12705373,
+      "txCount": 258,
+      "explorerUrl": "https://plasmascan.to/address/0x7719c4974221ac2ea9463766488e1742e467ce8c",
+      "deltaXpl": null
+    },
+    {
+      "rank": 14,
       "address": "0xdc78606612d8777fa57439072c9669f92980fbd0",
       "label": null,
       "balanceXpl": 100000000,
@@ -140,7 +150,7 @@
       "deltaXpl": 0
     },
     {
-      "rank": 14,
+      "rank": 15,
       "address": "0x344a8083a88161bb9db4c7053c55e5a1f2a4dac0",
       "label": null,
       "balanceXpl": 100000000,
@@ -148,19 +158,9 @@
       "txCount": 1,
       "explorerUrl": "https://plasmascan.to/address/0x344a8083a88161bb9db4c7053c55e5a1f2a4dac0",
       "deltaXpl": 0
-    },
-    {
-      "rank": 15,
-      "address": "0x474470b1984dea3a1331bf4d39ee3ec27ab755e1",
-      "label": null,
-      "balanceXpl": 100000000,
-      "pctSupply": 1,
-      "txCount": 1,
-      "explorerUrl": "https://plasmascan.to/address/0x474470b1984dea3a1331bf4d39ee3ec27ab755e1",
-      "deltaXpl": null
     }
   ],
-  "holderDeltaPct": -0.3992095225242102,
+  "holderDeltaPct": 0.15408920079864752,
   "largeTransfers": [],
   "rewardCandidates": [],
   "unlockEvents": [
@@ -192,8 +192,8 @@
     "notes": [
       "No labeled exchange flow detected in the scanned window."
     ],
-    "priceUsd": 0.02456838
+    "priceUsd": 0.02333873
   },
   "thresholdXpl": 250000,
-  "scannedTxCount": 291
+  "scannedTxCount": 294
 }
