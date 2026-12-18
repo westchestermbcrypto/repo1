@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T01:51:26.187Z",
+  "generatedAt": "2026-12-18T07:30:06.315Z",
   "market": {
-    "priceUsd": 0.02496986,
-    "marketCapUsd": 124555256,
-    "volume24hUsd": 35194584,
-    "change1hPct": 0.9954,
-    "change24hPct": 6.53516,
-    "change7dPct": 6.2052
+    "priceUsd": 0.02462007,
+    "marketCapUsd": 122826795,
+    "volume24hUsd": 34303986,
+    "change1hPct": -0.0268,
+    "change24hPct": 1.57902,
+    "change7dPct": 10.2198
   },
   "holders": [
     {
@@ -53,11 +53,11 @@
       "rank": 5,
       "address": "0x6100e367285b01f48d07953803a2d8dca5d19873",
       "label": "Plasma: WXPL Token",
-      "balanceXpl": 354033679.14874274,
-      "pctSupply": 3.54033679,
-      "txCount": 224330,
+      "balanceXpl": 354388553.76075256,
+      "pctSupply": 3.54388554,
+      "txCount": 224345,
       "explorerUrl": "https://plasmascan.to/address/0x6100e367285b01f48d07953803a2d8dca5d19873",
-      "deltaXpl": 33156250.876757383
+      "deltaXpl": 354874.6120098233
     },
     {
       "rank": 6,
@@ -103,11 +103,11 @@
       "rank": 10,
       "address": "0x8e88826f42a0f5f199a9c91c3798c626326730b4",
       "label": "Unit: Native Chain Treasury",
-      "balanceXpl": 162207498.7953633,
+      "balanceXpl": 162207498.79529375,
       "pctSupply": 1.62207499,
-      "txCount": 29934,
+      "txCount": 29936,
       "explorerUrl": "https://plasmascan.to/address/0x8e88826f42a0f5f199a9c91c3798c626326730b4",
-      "deltaXpl": 0
+      "deltaXpl": -0.00006955862045288086
     },
     {
       "rank": 11,
@@ -160,7 +160,7 @@
       "deltaXpl": 0
     }
   ],
-  "holderDeltaPct": 0.5428726768765358,
+  "holderDeltaPct": 0.005779046751761578,
   "largeTransfers": [],
   "rewardCandidates": [],
   "unlockEvents": [
@@ -187,14 +187,13 @@
   ],
   "signal": {
     "bias": "neutral",
-    "score": 0.5,
+    "score": 0,
     "netExchangeFlowXpl": 0,
     "notes": [
-      "No labeled exchange flow detected in the scanned window.",
-      "Top-15 holder combined balance is up 0.54% vs. the prior snapshot -- concentration increasing."
+      "No labeled exchange flow detected in the scanned window."
     ],
-    "priceUsd": 0.02496986
+    "priceUsd": 0.02462007
   },
   "thresholdXpl": 250000,
-  "scannedTxCount": 289
+  "scannedTxCount": 293
 }
