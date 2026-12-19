@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T22:56:14.697Z",
+  "generatedAt": "2026-12-19T01:48:57.702Z",
   "market": {
-    "priceUsd": 0.02509046,
-    "marketCapUsd": 125096988,
-    "volume24hUsd": 37280805,
-    "change1hPct": 0.6772,
-    "change24hPct": -0.3607,
-    "change7dPct": 7.5132
+    "priceUsd": 0.02566902,
+    "marketCapUsd": 128059894,
+    "volume24hUsd": 36939104,
+    "change1hPct": 0.6665,
+    "change24hPct": 2.88698,
+    "change7dPct": -0.4148
   },
   "holders": [
     {
@@ -43,21 +43,21 @@
       "rank": 4,
       "address": "0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
       "label": null,
-      "balanceXpl": 383548137.12274456,
-      "pctSupply": 3.83548137,
-      "txCount": 14115,
+      "balanceXpl": 384748641.6623242,
+      "pctSupply": 3.84748642,
+      "txCount": 14118,
       "explorerUrl": "https://plasmascan.to/address/0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
-      "deltaXpl": 1310782.1765050888
+      "deltaXpl": 1200504.53957963
     },
     {
       "rank": 5,
       "address": "0x6100e367285b01f48d07953803a2d8dca5d19873",
       "label": "Plasma: WXPL Token",
-      "balanceXpl": 353635416.76598656,
-      "pctSupply": 3.53635417,
-      "txCount": 224377,
+      "balanceXpl": 353276775.5292789,
+      "pctSupply": 3.53276776,
+      "txCount": 224381,
       "explorerUrl": "https://plasmascan.to/address/0x6100e367285b01f48d07953803a2d8dca5d19873",
-      "deltaXpl": -214914.3483736515
+      "deltaXpl": -358641.2367076874
     },
     {
       "rank": 6,
@@ -160,7 +160,7 @@
       "deltaXpl": 0
     }
   ],
-  "holderDeltaPct": 0.017845689237048754,
+  "holderDeltaPct": 0.013706899596298427,
   "largeTransfers": [],
   "rewardCandidates": [],
   "unlockEvents": [
@@ -186,14 +186,14 @@
     }
   ],
   "signal": {
-    "bias": "accumulation-leaning",
-    "score": 1,
-    "netExchangeFlowXpl": 37770.96,
+    "bias": "neutral",
+    "score": 0,
+    "netExchangeFlowXpl": 0,
     "notes": [
-      "Net outflow from labeled exchange wallets over the scanned window (37,771 XPL) -- tokens moving to self-custody, historically a mild accumulation signal."
+      "No labeled exchange flow detected in the scanned window."
     ],
-    "priceUsd": 0.02509046
+    "priceUsd": 0.02566902
   },
   "thresholdXpl": 250000,
-  "scannedTxCount": 289
+  "scannedTxCount": 282
 }
