@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T02:47:09.682Z",
+  "generatedAt": "2026-12-20T08:51:19.717Z",
   "market": {
-    "priceUsd": 0.02598467,
-    "marketCapUsd": 129641252,
-    "volume24hUsd": 28252919,
-    "change1hPct": -0.1436,
-    "change24hPct": 1.70752,
-    "change7dPct": 1.121
+    "priceUsd": 0.02580209,
+    "marketCapUsd": 128737279,
+    "volume24hUsd": 25537327,
+    "change1hPct": -0.349,
+    "change24hPct": -1.04181,
+    "change7dPct": 1.1083
   },
   "holders": [
     {
@@ -53,11 +53,11 @@
       "rank": 5,
       "address": "0x6100e367285b01f48d07953803a2d8dca5d19873",
       "label": "Plasma: WXPL Token",
-      "balanceXpl": 353083521.592877,
-      "pctSupply": 3.53083522,
-      "txCount": 224458,
+      "balanceXpl": 352995804.73593444,
+      "pctSupply": 3.52995805,
+      "txCount": 224466,
       "explorerUrl": "https://plasmascan.to/address/0x6100e367285b01f48d07953803a2d8dca5d19873",
-      "deltaXpl": 242175.77318024635
+      "deltaXpl": -87716.85694253445
     },
     {
       "rank": 6,
@@ -107,7 +107,7 @@
       "pctSupply": 1.62205502,
       "txCount": 29941,
       "explorerUrl": "https://plasmascan.to/address/0x8e88826f42a0f5f199a9c91c3798c626326730b4",
-      "deltaXpl": 84.48596197366714
+      "deltaXpl": 0
     },
     {
       "rank": 11,
@@ -160,7 +160,7 @@
       "deltaXpl": 0
     }
   ],
-  "holderDeltaPct": 0.003945580057505368,
+  "holderDeltaPct": -0.0014285472483762144,
   "largeTransfers": [],
   "rewardCandidates": [],
   "unlockEvents": [
@@ -192,7 +192,7 @@
     "notes": [
       "No labeled exchange flow detected in the scanned window."
     ],
-    "priceUsd": 0.02598467
+    "priceUsd": 0.02580209
   },
   "thresholdXpl": 250000,
   "scannedTxCount": 293
