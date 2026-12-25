@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T00:27:11.847Z",
+  "generatedAt": "2026-12-25T06:41:48.152Z",
   "market": {
-    "priceUsd": 0.02617429,
-    "marketCapUsd": 136564187,
-    "volume24hUsd": 34772071,
-    "change1hPct": 0.3748,
-    "change24hPct": 4.94317,
-    "change7dPct": 3.5496
+    "priceUsd": 0.02624422,
+    "marketCapUsd": 136907339,
+    "volume24hUsd": 31424357,
+    "change1hPct": 1.1883,
+    "change24hPct": 4.04175,
+    "change7dPct": 5.8785
   },
   "holders": [
     {
@@ -43,21 +43,21 @@
       "rank": 4,
       "address": "0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
       "label": null,
-      "balanceXpl": 397441878.8158093,
-      "pctSupply": 3.97441879,
-      "txCount": 14244,
+      "balanceXpl": 390841878.81559914,
+      "pctSupply": 3.90841879,
+      "txCount": 14246,
       "explorerUrl": "https://plasmascan.to/address/0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
-      "deltaXpl": 0
+      "deltaXpl": -6600000.000210166
     },
     {
       "rank": 5,
       "address": "0x6100e367285b01f48d07953803a2d8dca5d19873",
       "label": "Plasma: WXPL Token",
-      "balanceXpl": 356360646.9435075,
-      "pctSupply": 3.56360647,
-      "txCount": 224961,
+      "balanceXpl": 355632183.32431465,
+      "pctSupply": 3.55632183,
+      "txCount": 225008,
       "explorerUrl": "https://plasmascan.to/address/0x6100e367285b01f48d07953803a2d8dca5d19873",
-      "deltaXpl": -432053.32121008635
+      "deltaXpl": -728463.6191928387
     },
     {
       "rank": 6,
@@ -103,11 +103,11 @@
       "rank": 10,
       "address": "0x8e88826f42a0f5f199a9c91c3798c626326730b4",
       "label": "Unit: Native Chain Treasury",
-      "balanceXpl": 162004197.57414696,
+      "balanceXpl": 162004197.57407722,
       "pctSupply": 1.62004198,
-      "txCount": 29956,
+      "txCount": 29959,
       "explorerUrl": "https://plasmascan.to/address/0x8e88826f42a0f5f199a9c91c3798c626326730b4",
-      "deltaXpl": 0
+      "deltaXpl": -0.00006973743438720703
     },
     {
       "rank": 11,
@@ -160,7 +160,7 @@
       "deltaXpl": 0
     }
   ],
-  "holderDeltaPct": -0.007019839902078988,
+  "holderDeltaPct": -0.11907848035447872,
   "largeTransfers": [],
   "rewardCandidates": [],
   "unlockEvents": [
@@ -192,8 +192,8 @@
     "notes": [
       "No labeled exchange flow detected in the scanned window."
     ],
-    "priceUsd": 0.02617429
+    "priceUsd": 0.02624422
   },
   "thresholdXpl": 250000,
-  "scannedTxCount": 300
+  "scannedTxCount": 294
 }
