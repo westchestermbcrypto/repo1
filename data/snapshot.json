@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T20:22:04.311Z",
+  "generatedAt": "2026-12-25T00:27:11.847Z",
   "market": {
-    "priceUsd": 0.02524525,
-    "marketCapUsd": 125945738,
-    "volume24hUsd": 34357044,
-    "change1hPct": -0.5151,
-    "change24hPct": 3.39901,
-    "change7dPct": -1.8033
+    "priceUsd": 0.02617429,
+    "marketCapUsd": 136564187,
+    "volume24hUsd": 34772071,
+    "change1hPct": 0.3748,
+    "change24hPct": 4.94317,
+    "change7dPct": 3.5496
   },
   "holders": [
     {
@@ -53,11 +53,11 @@
       "rank": 5,
       "address": "0x6100e367285b01f48d07953803a2d8dca5d19873",
       "label": "Plasma: WXPL Token",
-      "balanceXpl": 356792700.2647176,
-      "pctSupply": 3.567927,
-      "txCount": 224935,
+      "balanceXpl": 356360646.9435075,
+      "pctSupply": 3.56360647,
+      "txCount": 224961,
       "explorerUrl": "https://plasmascan.to/address/0x6100e367285b01f48d07953803a2d8dca5d19873",
-      "deltaXpl": -1637849.3061061502
+      "deltaXpl": -432053.32121008635
     },
     {
       "rank": 6,
@@ -87,7 +87,7 @@
       "pctSupply": 2.34945724,
       "txCount": 92,
       "explorerUrl": "https://plasmascan.to/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
-      "deltaXpl": -2.682209014892578e-7
+      "deltaXpl": 0
     },
     {
       "rank": 9,
@@ -107,7 +107,7 @@
       "pctSupply": 1.62004198,
       "txCount": 29956,
       "explorerUrl": "https://plasmascan.to/address/0x8e88826f42a0f5f199a9c91c3798c626326730b4",
-      "deltaXpl": -865.7757696509361
+      "deltaXpl": 0
     },
     {
       "rank": 11,
@@ -160,7 +160,7 @@
       "deltaXpl": 0
     }
   ],
-  "holderDeltaPct": -0.026618139319778168,
+  "holderDeltaPct": -0.007019839902078988,
   "largeTransfers": [],
   "rewardCandidates": [],
   "unlockEvents": [
@@ -192,8 +192,8 @@
     "notes": [
       "No labeled exchange flow detected in the scanned window."
     ],
-    "priceUsd": 0.02524525
+    "priceUsd": 0.02617429
   },
   "thresholdXpl": 250000,
-  "scannedTxCount": 285
+  "scannedTxCount": 300
 }
