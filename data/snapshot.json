@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T14:24:12.730Z",
+  "generatedAt": "2026-12-25T19:58:15.130Z",
   "market": {
-    "priceUsd": 0.0258765,
-    "marketCapUsd": 134957971,
-    "volume24hUsd": 31253638,
-    "change1hPct": -0.8553,
-    "change24hPct": 1.84543,
-    "change7dPct": 5.4249
+    "priceUsd": 0.02544939,
+    "marketCapUsd": 132760971,
+    "volume24hUsd": 25588444,
+    "change1hPct": -0.1318,
+    "change24hPct": 0.72244,
+    "change7dPct": -0.1187
   },
   "holders": [
     {
@@ -47,17 +47,17 @@
       "pctSupply": 3.85917745,
       "txCount": 14259,
       "explorerUrl": "https://plasmascan.to/address/0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
-      "deltaXpl": -4924134.237767756
+      "deltaXpl": 0
     },
     {
       "rank": 5,
       "address": "0x6100e367285b01f48d07953803a2d8dca5d19873",
       "label": "Plasma: WXPL Token",
-      "balanceXpl": 356950769.4587959,
-      "pctSupply": 3.56950769,
-      "txCount": 225034,
+      "balanceXpl": 357189789.94338024,
+      "pctSupply": 3.5718979,
+      "txCount": 225065,
       "explorerUrl": "https://plasmascan.to/address/0x6100e367285b01f48d07953803a2d8dca5d19873",
-      "deltaXpl": 1318586.1344812512
+      "deltaXpl": 239020.4845843315
     },
     {
       "rank": 6,
@@ -83,11 +83,11 @@
       "rank": 8,
       "address": "0x5a52e96bacdabb82fd05763e25335261b270efcb",
       "label": "Binance 28",
-      "balanceXpl": 234945724.18093476,
+      "balanceXpl": 234945724.18093467,
       "pctSupply": 2.34945724,
-      "txCount": 94,
+      "txCount": 95,
       "explorerUrl": "https://plasmascan.to/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
-      "deltaXpl": -1.7881393432617188e-7
+      "deltaXpl": -8.940696716308594e-8
     },
     {
       "rank": 9,
@@ -103,14 +103,24 @@
       "rank": 10,
       "address": "0x8e88826f42a0f5f199a9c91c3798c626326730b4",
       "label": "Unit: Native Chain Treasury",
-      "balanceXpl": 161983660.72309458,
-      "pctSupply": 1.61983661,
-      "txCount": 29963,
+      "balanceXpl": 161982486.84567547,
+      "pctSupply": 1.61982487,
+      "txCount": 29965,
       "explorerUrl": "https://plasmascan.to/address/0x8e88826f42a0f5f199a9c91c3798c626326730b4",
-      "deltaXpl": -20536.850982636213
+      "deltaXpl": -1173.8774191141129
     },
     {
       "rank": 11,
+      "address": "0xee5b5b923ffce93a870b3104b7ca09c3db80047a",
+      "label": "Bybit: Hot Wallet 4",
+      "balanceXpl": 138999999.999958,
+      "pctSupply": 1.39,
+      "txCount": 11,
+      "explorerUrl": "https://plasmascan.to/address/0xee5b5b923ffce93a870b3104b7ca09c3db80047a",
+      "deltaXpl": null
+    },
+    {
+      "rank": 12,
       "address": "0xda7fee39c52f0873e5881813da860f07c991441e",
       "label": null,
       "balanceXpl": 136991420.6499981,
@@ -120,7 +130,7 @@
       "deltaXpl": 0
     },
     {
-      "rank": 12,
+      "rank": 13,
       "address": "0x7e52d521d24c04cb36c70130d92a2c1571e0b5a8",
       "label": null,
       "balanceXpl": 117129400.4,
@@ -130,7 +140,7 @@
       "deltaXpl": 0
     },
     {
-      "rank": 13,
+      "rank": 14,
       "address": "0xdc78606612d8777fa57439072c9669f92980fbd0",
       "label": null,
       "balanceXpl": 100000000,
@@ -140,7 +150,7 @@
       "deltaXpl": 0
     },
     {
-      "rank": 14,
+      "rank": 15,
       "address": "0x344a8083a88161bb9db4c7053c55e5a1f2a4dac0",
       "label": null,
       "balanceXpl": 100000000,
@@ -148,19 +158,9 @@
       "txCount": 1,
       "explorerUrl": "https://plasmascan.to/address/0x344a8083a88161bb9db4c7053c55e5a1f2a4dac0",
       "deltaXpl": 0
-    },
-    {
-      "rank": 15,
-      "address": "0x474470b1984dea3a1331bf4d39ee3ec27ab755e1",
-      "label": null,
-      "balanceXpl": 100000000,
-      "pctSupply": 1,
-      "txCount": 1,
-      "explorerUrl": "https://plasmascan.to/address/0x474470b1984dea3a1331bf4d39ee3ec27ab755e1",
-      "deltaXpl": 0
     }
   ],
-  "holderDeltaPct": -0.05898964487457649,
+  "holderDeltaPct": 0.6387034121243912,
   "largeTransfers": [],
   "rewardCandidates": [],
   "unlockEvents": [
@@ -187,13 +187,14 @@
   ],
   "signal": {
     "bias": "neutral",
-    "score": 0,
+    "score": 0.5,
     "netExchangeFlowXpl": 0,
     "notes": [
-      "No labeled exchange flow detected in the scanned window."
+      "No labeled exchange flow detected in the scanned window.",
+      "Top-15 holder combined balance is up 0.64% vs. the prior snapshot -- concentration increasing."
     ],
-    "priceUsd": 0.0258765
+    "priceUsd": 0.02544939
   },
   "thresholdXpl": 250000,
-  "scannedTxCount": 292
+  "scannedTxCount": 295
 }
