@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T07:28:54.953Z",
+  "generatedAt": "2026-12-30T15:26:03.379Z",
   "holders": [
     {
       "rank": 1,
@@ -32,18 +32,18 @@
       "rank": 4,
       "address": "0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
       "label": null,
-      "balanceXpl": 403048497.6226473,
-      "pctSupply": 4.03048498,
-      "txCount": 14427,
+      "balanceXpl": 394348497.62245727,
+      "pctSupply": 3.94348498,
+      "txCount": 14431,
       "explorerUrl": "https://plasmascan.to/address/0xf2b1925c89d253b3103a6b6694681ef9f9864f4f"
     },
     {
       "rank": 5,
       "address": "0x6100e367285b01f48d07953803a2d8dca5d19873",
       "label": "Plasma: WXPL Token",
-      "balanceXpl": 359281763.9899318,
-      "pctSupply": 3.59281764,
-      "txCount": 225574,
+      "balanceXpl": 357197280.03053296,
+      "pctSupply": 3.5719728,
+      "txCount": 225661,
       "explorerUrl": "https://plasmascan.to/address/0x6100e367285b01f48d07953803a2d8dca5d19873"
     },
     {
@@ -70,7 +70,7 @@
       "label": "Binance 28",
       "balanceXpl": 234945724.18084702,
       "pctSupply": 2.34945724,
-      "txCount": 98,
+      "txCount": 99,
       "explorerUrl": "https://plasmascan.to/address/0x5a52e96bacdabb82fd05763e25335261b270efcb"
     },
     {
@@ -86,9 +86,9 @@
       "rank": 10,
       "address": "0x8e88826f42a0f5f199a9c91c3798c626326730b4",
       "label": "Unit: Native Chain Treasury",
-      "balanceXpl": 161796134.16448474,
-      "pctSupply": 1.61796134,
-      "txCount": 29982,
+      "balanceXpl": 158303893.78139004,
+      "pctSupply": 1.58303894,
+      "txCount": 29987,
       "explorerUrl": "https://plasmascan.to/address/0x8e88826f42a0f5f199a9c91c3798c626326730b4"
     },
     {
