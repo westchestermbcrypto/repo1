@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T09:39:27.380Z",
+  "generatedAt": "2026-12-31T17:36:27.851Z",
   "market": {
-    "priceUsd": 0.02577384,
-    "marketCapUsd": 134453514,
-    "volume24hUsd": 36075039,
-    "change1hPct": -0.2987,
-    "change24hPct": 4.13278,
-    "change7dPct": 3.4057
+    "priceUsd": 0.0240264,
+    "marketCapUsd": 125337698,
+    "volume24hUsd": 30260339,
+    "change1hPct": -0.9108,
+    "change24hPct": -2.91786,
+    "change7dPct": -5.6818
   },
   "holders": [
     {
@@ -17,7 +17,7 @@
       "pctSupply": 21.507508,
       "txCount": 85,
       "explorerUrl": "https://plasmascan.to/address/0xf97ba376d3ecb36c4472b1d3c5aaf2d158c28558",
-      "deltaXpl": null
+      "deltaXpl": 0
     },
     {
       "rank": 2,
@@ -27,7 +27,7 @@
       "pctSupply": 10.2527723,
       "txCount": 288,
       "explorerUrl": "https://plasmascan.to/address/0xcf54cb695a70f466fd5a271f85a7e268c2c97b25",
-      "deltaXpl": null
+      "deltaXpl": 0
     },
     {
       "rank": 3,
@@ -37,27 +37,27 @@
       "pctSupply": 5.55554681,
       "txCount": 1,
       "explorerUrl": "https://plasmascan.to/address/0x0e7b99b9b6b8d33ffc2a6adbe54a3746e4e2a97a",
-      "deltaXpl": null
+      "deltaXpl": 0
     },
     {
       "rank": 4,
       "address": "0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
       "label": null,
-      "balanceXpl": 390753894.55518454,
+      "balanceXpl": 390753894.55519456,
       "pctSupply": 3.90753895,
-      "txCount": 14455,
+      "txCount": 14456,
       "explorerUrl": "https://plasmascan.to/address/0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
-      "deltaXpl": null
+      "deltaXpl": 0.000010013580322265625
     },
     {
       "rank": 5,
       "address": "0x6100e367285b01f48d07953803a2d8dca5d19873",
       "label": "Plasma: WXPL Token",
-      "balanceXpl": 353663028.10056806,
-      "pctSupply": 3.53663028,
-      "txCount": 225900,
+      "balanceXpl": 355158365.8820773,
+      "pctSupply": 3.55158366,
+      "txCount": 226037,
       "explorerUrl": "https://plasmascan.to/address/0x6100e367285b01f48d07953803a2d8dca5d19873",
-      "deltaXpl": null
+      "deltaXpl": 1495337.7815092206
     },
     {
       "rank": 6,
@@ -67,7 +67,7 @@
       "pctSupply": 2.65,
       "txCount": 64,
       "explorerUrl": "https://plasmascan.to/address/0xf977814e90da44bfa03b6295a0616a897441acec",
-      "deltaXpl": null
+      "deltaXpl": 0
     },
     {
       "rank": 7,
@@ -77,7 +77,7 @@
       "pctSupply": 2.61921853,
       "txCount": 5680,
       "explorerUrl": "https://plasmascan.to/address/0x405fbc9004d857903bfd6b3357792d71a50726b0",
-      "deltaXpl": null
+      "deltaXpl": 0
     },
     {
       "rank": 8,
@@ -85,9 +85,9 @@
       "label": "Binance 28",
       "balanceXpl": 234945724.18084702,
       "pctSupply": 2.34945724,
-      "txCount": 102,
+      "txCount": 104,
       "explorerUrl": "https://plasmascan.to/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
-      "deltaXpl": null
+      "deltaXpl": 0
     },
     {
       "rank": 9,
@@ -97,7 +97,7 @@
       "pctSupply": 1.90936195,
       "txCount": 1214,
       "explorerUrl": "https://plasmascan.to/address/0xa4e25178bbc0409944df09aaebe110ce858374a4",
-      "deltaXpl": null
+      "deltaXpl": 0
     },
     {
       "rank": 10,
@@ -107,7 +107,7 @@
       "pctSupply": 1.58354099,
       "txCount": 29991,
       "explorerUrl": "https://plasmascan.to/address/0x8e88826f42a0f5f199a9c91c3798c626326730b4",
-      "deltaXpl": null
+      "deltaXpl": 0
     },
     {
       "rank": 11,
@@ -117,7 +117,7 @@
       "pctSupply": 1.36991421,
       "txCount": 22,
       "explorerUrl": "https://plasmascan.to/address/0xda7fee39c52f0873e5881813da860f07c991441e",
-      "deltaXpl": null
+      "deltaXpl": 0
     },
     {
       "rank": 12,
@@ -127,7 +127,7 @@
       "pctSupply": 1.171294,
       "txCount": 8,
       "explorerUrl": "https://plasmascan.to/address/0x7e52d521d24c04cb36c70130d92a2c1571e0b5a8",
-      "deltaXpl": null
+      "deltaXpl": 0
     },
     {
       "rank": 13,
@@ -137,7 +137,7 @@
       "pctSupply": 1.16,
       "txCount": 16,
       "explorerUrl": "https://plasmascan.to/address/0xee5b5b923ffce93a870b3104b7ca09c3db80047a",
-      "deltaXpl": null
+      "deltaXpl": 0
     },
     {
       "rank": 14,
@@ -147,7 +147,7 @@
       "pctSupply": 1,
       "txCount": 1,
       "explorerUrl": "https://plasmascan.to/address/0xdc78606612d8777fa57439072c9669f92980fbd0",
-      "deltaXpl": null
+      "deltaXpl": 0
     },
     {
       "rank": 15,
@@ -157,17 +157,17 @@
       "pctSupply": 1,
       "txCount": 1,
       "explorerUrl": "https://plasmascan.to/address/0x344a8083a88161bb9db4c7053c55e5a1f2a4dac0",
-      "deltaXpl": null
+      "deltaXpl": 0
     }
   ],
-  "holderDeltaPct": null,
+  "holderDeltaPct": 0.02428569413675632,
   "largeTransfers": [],
   "rewardCandidates": [
     {
       "address": "0x920191e006681f6d74fae70c6d0bc24b28b369b8",
       "dayKey": "2026-12-31",
-      "distinctRecipients": 17,
-      "transferCount": 26,
+      "distinctRecipients": 28,
+      "transferCount": 66,
       "confidence": "low"
     }
   ],
@@ -200,8 +200,8 @@
     "notes": [
       "No labeled exchange flow detected in the scanned window."
     ],
-    "priceUsd": 0.02577384
+    "priceUsd": 0.0240264
   },
   "thresholdXpl": 250000,
-  "scannedTxCount": 275
+  "scannedTxCount": 287
 }
