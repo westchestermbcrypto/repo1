@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T17:36:27.851Z",
+  "generatedAt": "2026-12-31T22:56:05.552Z",
   "market": {
-    "priceUsd": 0.0240264,
-    "marketCapUsd": 125337698,
-    "volume24hUsd": 30260339,
-    "change1hPct": -0.9108,
-    "change24hPct": -2.91786,
-    "change7dPct": -5.6818
+    "priceUsd": 0.02425064,
+    "marketCapUsd": 126485862,
+    "volume24hUsd": 29444219,
+    "change1hPct": 1.3105,
+    "change24hPct": -2.96309,
+    "change7dPct": -5.5369
   },
   "holders": [
     {
@@ -47,17 +47,17 @@
       "pctSupply": 3.90753895,
       "txCount": 14456,
       "explorerUrl": "https://plasmascan.to/address/0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
-      "deltaXpl": 0.000010013580322265625
+      "deltaXpl": 0
     },
     {
       "rank": 5,
       "address": "0x6100e367285b01f48d07953803a2d8dca5d19873",
       "label": "Plasma: WXPL Token",
-      "balanceXpl": 355158365.8820773,
-      "pctSupply": 3.55158366,
-      "txCount": 226037,
+      "balanceXpl": 354724402.7137508,
+      "pctSupply": 3.54724403,
+      "txCount": 226076,
       "explorerUrl": "https://plasmascan.to/address/0x6100e367285b01f48d07953803a2d8dca5d19873",
-      "deltaXpl": 1495337.7815092206
+      "deltaXpl": -433963.1683264971
     },
     {
       "rank": 6,
@@ -103,11 +103,11 @@
       "rank": 10,
       "address": "0x8e88826f42a0f5f199a9c91c3798c626326730b4",
       "label": "Unit: Native Chain Treasury",
-      "balanceXpl": 158354099.2689888,
-      "pctSupply": 1.58354099,
-      "txCount": 29991,
+      "balanceXpl": 158354608.32141885,
+      "pctSupply": 1.58354608,
+      "txCount": 29992,
       "explorerUrl": "https://plasmascan.to/address/0x8e88826f42a0f5f199a9c91c3798c626326730b4",
-      "deltaXpl": 0
+      "deltaXpl": 509.0524300634861
     },
     {
       "rank": 11,
@@ -160,15 +160,15 @@
       "deltaXpl": 0
     }
   ],
-  "holderDeltaPct": 0.02428569413675632,
+  "holderDeltaPct": -0.0070379939177148566,
   "largeTransfers": [],
   "rewardCandidates": [
     {
       "address": "0x920191e006681f6d74fae70c6d0bc24b28b369b8",
       "dayKey": "2026-12-31",
-      "distinctRecipients": 28,
-      "transferCount": 66,
-      "confidence": "low"
+      "distinctRecipients": 47,
+      "transferCount": 110,
+      "confidence": "medium"
     }
   ],
   "unlockEvents": [
@@ -200,8 +200,8 @@
     "notes": [
       "No labeled exchange flow detected in the scanned window."
     ],
-    "priceUsd": 0.0240264
+    "priceUsd": 0.02425064
   },
   "thresholdXpl": 250000,
-  "scannedTxCount": 287
+  "scannedTxCount": 290
 }
