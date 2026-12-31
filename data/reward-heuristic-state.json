@@ -1,3 +1,632 @@
 {
-  "buckets": {}
+  "buckets": {
+    "0xdecae63e26ae99e297fa1d307ea91a578d9fd8e6|2026-12-31": {
+      "fromAddress": "0xdecae63e26ae99e297fa1d307ea91a578d9fd8e6",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x6aad3fd10216b026eaabdcbd8992045ac9355ade"
+      ],
+      "count": 19,
+      "lastTs": 1798709963
+    },
+    "0xa2c7dcb9e59adb08d7f0827471fd8b829bd7915e|2026-12-31": {
+      "fromAddress": "0xa2c7dcb9e59adb08d7f0827471fd8b829bd7915e",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x334987c80502e44f053dde057af1647fcb827808"
+      ],
+      "count": 7,
+      "lastTs": 1798709963
+    },
+    "0x429e8ab38b4203ec8dabb5fa798ff24c3bd560c8|2026-12-31": {
+      "fromAddress": "0x429e8ab38b4203ec8dabb5fa798ff24c3bd560c8",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x334987c80502e44f053dde057af1647fcb827808"
+      ],
+      "count": 7,
+      "lastTs": 1798709963
+    },
+    "0xab8675a918f1c0e9ba7038cbb842c0b8f74554f4|2026-12-31": {
+      "fromAddress": "0xab8675a918f1c0e9ba7038cbb842c0b8f74554f4",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xd82743cc26cecbc08450b082bf0403ffdc9372d0"
+      ],
+      "count": 20,
+      "lastTs": 1798709963
+    },
+    "0xe41d20cc961379ea02fb649b5b9922de0ce7df1d|2026-12-31": {
+      "fromAddress": "0xe41d20cc961379ea02fb649b5b9922de0ce7df1d",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xd82743cc26cecbc08450b082bf0403ffdc9372d0"
+      ],
+      "count": 20,
+      "lastTs": 1798709963
+    },
+    "0x8432e90b463ec34ed956d4f07a463043cbb1708f|2026-12-31": {
+      "fromAddress": "0x8432e90b463ec34ed956d4f07a463043cbb1708f",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x2356f9d179ae82e8d8f8fce85dd47a237a3e79bb"
+      ],
+      "count": 2,
+      "lastTs": 1798709963
+    },
+    "0xa5318bd991c4a19efc6d716f78697cfb8209342e|2026-12-31": {
+      "fromAddress": "0xa5318bd991c4a19efc6d716f78697cfb8209342e",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x334987c80502e44f053dde057af1647fcb827808"
+      ],
+      "count": 7,
+      "lastTs": 1798709963
+    },
+    "0xcec6c258ecc353495dc19a6ea099891878337b51|2026-12-31": {
+      "fromAddress": "0xcec6c258ecc353495dc19a6ea099891878337b51",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+      ],
+      "count": 11,
+      "lastTs": 1798709963
+    },
+    "0x920191e006681f6d74fae70c6d0bc24b28b369b8|2026-12-31": {
+      "fromAddress": "0x920191e006681f6d74fae70c6d0bc24b28b369b8",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xb17f56d9cc70d10c8e2aa22ebddc1128e892c149",
+        "0xec6c2f4155995218da5c7894733631b883a49c37",
+        "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb",
+        "0xa37ce3f103565e08fd9d6efef3102997ca9c7ae7",
+        "0xeb6917d6b0a6bfc86c9487446b2b3b0a9060635b",
+        "0x8494242abffa64e36f39dfba32cf6b181eb4d9fc",
+        "0x043d9c97a1de142d93ace678937fcb3b4d503dca",
+        "0xf1627d43dfffff516f84ec90f42d6836e3377ba1",
+        "0x8e75bd7060fb4ad34d6856c141451f8e9904a241",
+        "0x8f017d1c093b10899e2e3d2d8260bb7c7ed0a6ca",
+        "0xa5a1152a4d0ad7a857403eef254872bf1d9f7ff2",
+        "0x126cb3279de3e3816d51b084881bae6e5ecfbaeb",
+        "0x38bdd89ab8fa1276b2be4e05165d474349330b9c",
+        "0x3b5d67bf75c137560d18c6bfdca93d4e44ba467e",
+        "0x543a96a9881941c5eb48d5e558af5d3abf3ccd06",
+        "0x43fb7ba56aa0d6d344e84bb44f25dc224ffbee8e",
+        "0xf746bfe66924c705200984c061c1b2ccd1caca01"
+      ],
+      "count": 26,
+      "lastTs": 1798709963
+    },
+    "0xb0bada5d45d939a03c6d211d24a61a4418d7cd13|2026-12-31": {
+      "fromAddress": "0xb0bada5d45d939a03c6d211d24a61a4418d7cd13",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xf0002b2f97bc4830943cb0fbf875af1c13af0ec0"
+      ],
+      "count": 1,
+      "lastTs": 1798709963
+    },
+    "0x93872b176719eebb2f7d664c879aed4cd9b4eb7e|2026-12-31": {
+      "fromAddress": "0x93872b176719eebb2f7d664c879aed4cd9b4eb7e",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x6aad3fd10216b026eaabdcbd8992045ac9355ade"
+      ],
+      "count": 20,
+      "lastTs": 1798709963
+    },
+    "0x8192bf75cb263e543c4f2c06edb983139034aa0f|2026-12-31": {
+      "fromAddress": "0x8192bf75cb263e543c4f2c06edb983139034aa0f",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xdd7f3df04370885c6ba8a6fd0947d617ffc39ca3"
+      ],
+      "count": 16,
+      "lastTs": 1798709963
+    },
+    "0x056eb7aba55ae378781bb8350ea0fed5560e7517|2026-12-31": {
+      "fromAddress": "0x056eb7aba55ae378781bb8350ea0fed5560e7517",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x334987c80502e44f053dde057af1647fcb827808"
+      ],
+      "count": 7,
+      "lastTs": 1798709962
+    },
+    "0x94860c01f0f039165c48c1cd2be4a2455e1bba5b|2026-12-31": {
+      "fromAddress": "0x94860c01f0f039165c48c1cd2be4a2455e1bba5b",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x334987c80502e44f053dde057af1647fcb827808"
+      ],
+      "count": 7,
+      "lastTs": 1798709962
+    },
+    "0xc0921638a2acad0bdcde93cf280b456b01c33b62|2026-12-31": {
+      "fromAddress": "0xc0921638a2acad0bdcde93cf280b456b01c33b62",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x334987c80502e44f053dde057af1647fcb827808"
+      ],
+      "count": 7,
+      "lastTs": 1798709962
+    },
+    "0x6dccc0a987129999a17297e0f8b423edbcd785bb|2026-12-31": {
+      "fromAddress": "0x6dccc0a987129999a17297e0f8b423edbcd785bb",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x03b70a23ae02323d8fb609c30180b9efc6d3d15d"
+      ],
+      "count": 2,
+      "lastTs": 1798709962
+    },
+    "0x42dafc8080b984ded097f4412a8a75dcd848fff3|2026-12-31": {
+      "fromAddress": "0x42dafc8080b984ded097f4412a8a75dcd848fff3",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x334987c80502e44f053dde057af1647fcb827808"
+      ],
+      "count": 6,
+      "lastTs": 1798709961
+    },
+    "0xa8c416e54c947dd0007408ee5f8a1f7d37a51d2c|2026-12-31": {
+      "fromAddress": "0xa8c416e54c947dd0007408ee5f8a1f7d37a51d2c",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x334987c80502e44f053dde057af1647fcb827808"
+      ],
+      "count": 6,
+      "lastTs": 1798709961
+    },
+    "0x3afa26c8161d9ad378b6551b6aae50d86ab18339|2026-12-31": {
+      "fromAddress": "0x3afa26c8161d9ad378b6551b6aae50d86ab18339",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x334987c80502e44f053dde057af1647fcb827808"
+      ],
+      "count": 6,
+      "lastTs": 1798709961
+    },
+    "0x2e089b5043b6b1c94ee6b99ea1ae9272cce4c8e4|2026-12-31": {
+      "fromAddress": "0x2e089b5043b6b1c94ee6b99ea1ae9272cce4c8e4",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x334987c80502e44f053dde057af1647fcb827808"
+      ],
+      "count": 6,
+      "lastTs": 1798709961
+    },
+    "0xf1627d43dfffff516f84ec90f42d6836e3377ba1|2026-12-31": {
+      "fromAddress": "0xf1627d43dfffff516f84ec90f42d6836e3377ba1",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x391e7c679d29bd940d63be94ad22a25d25b5a604"
+      ],
+      "count": 1,
+      "lastTs": 1798709961
+    },
+    "0x2b3e75bc7190a2a82fd6ff6ed0bc3272947af6f3|2026-12-31": {
+      "fromAddress": "0x2b3e75bc7190a2a82fd6ff6ed0bc3272947af6f3",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x03b70a23ae02323d8fb609c30180b9efc6d3d15d"
+      ],
+      "count": 2,
+      "lastTs": 1798709961
+    },
+    "0x95709e969c0afc85fdb8eeff3e3bcb93e17f3864|2026-12-31": {
+      "fromAddress": "0x95709e969c0afc85fdb8eeff3e3bcb93e17f3864",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x03b70a23ae02323d8fb609c30180b9efc6d3d15d"
+      ],
+      "count": 2,
+      "lastTs": 1798709961
+    },
+    "0xdbbc817618dc087893a9f775edc386045ac20739|2026-12-31": {
+      "fromAddress": "0xdbbc817618dc087893a9f775edc386045ac20739",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+      ],
+      "count": 1,
+      "lastTs": 1798709960
+    },
+    "0x31a1dbdef674c859eb5539df72755ba94ce002e8|2026-12-31": {
+      "fromAddress": "0x31a1dbdef674c859eb5539df72755ba94ce002e8",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+      ],
+      "count": 1,
+      "lastTs": 1798709960
+    },
+    "0x8e75bd7060fb4ad34d6856c141451f8e9904a241|2026-12-31": {
+      "fromAddress": "0x8e75bd7060fb4ad34d6856c141451f8e9904a241",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x000000014f2cd9933bf278a16bc85f745f08dd00"
+      ],
+      "count": 1,
+      "lastTs": 1798709959
+    },
+    "0x62db264365a3cbbdf3fa337406ee75eb6717ab65|2026-12-31": {
+      "fromAddress": "0x62db264365a3cbbdf3fa337406ee75eb6717ab65",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x81ddd4a3ba7cf72951e5a0f404d257a15d8be970"
+      ],
+      "count": 1,
+      "lastTs": 1798709959
+    },
+    "0x8f017d1c093b10899e2e3d2d8260bb7c7ed0a6ca|2026-12-31": {
+      "fromAddress": "0x8f017d1c093b10899e2e3d2d8260bb7c7ed0a6ca",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xd3561da2bfcac843494854f7de1af98a3962925f"
+      ],
+      "count": 1,
+      "lastTs": 1798709958
+    },
+    "0xbbc896d686f4177d25e2faaacf0de8d82451e75b|2026-12-31": {
+      "fromAddress": "0xbbc896d686f4177d25e2faaacf0de8d82451e75b",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xb334a61a6209f14b5fa5f1684a4ed7621f66e1ef"
+      ],
+      "count": 1,
+      "lastTs": 1798709958
+    },
+    "0xb2ff5e3631fbc7345e38795df7e3cb71aa5eaa40|2026-12-31": {
+      "fromAddress": "0xb2ff5e3631fbc7345e38795df7e3cb71aa5eaa40",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+      ],
+      "count": 2,
+      "lastTs": 1798709958
+    },
+    "0x48f07c16cbd5f12939e1ab24b8a23d161d6c3596|2026-12-31": {
+      "fromAddress": "0x48f07c16cbd5f12939e1ab24b8a23d161d6c3596",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x0000000071727de22e5e9d8baf0edac6f37da032"
+      ],
+      "count": 1,
+      "lastTs": 1798709957
+    },
+    "0xa5a1152a4d0ad7a857403eef254872bf1d9f7ff2|2026-12-31": {
+      "fromAddress": "0xa5a1152a4d0ad7a857403eef254872bf1d9f7ff2",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xd3561da2bfcac843494854f7de1af98a3962925f"
+      ],
+      "count": 1,
+      "lastTs": 1798709957
+    },
+    "0x88421c88fb08c5de91dd5ad6acf16bb81d552b7a|2026-12-31": {
+      "fromAddress": "0x88421c88fb08c5de91dd5ad6acf16bb81d552b7a",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x81ddd4a3ba7cf72951e5a0f404d257a15d8be970"
+      ],
+      "count": 1,
+      "lastTs": 1798709957
+    },
+    "0xf89d7b9c864f589bbf53a82105107622b35eaa40|2026-12-31": {
+      "fromAddress": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+      ],
+      "count": 1,
+      "lastTs": 1798709957
+    },
+    "0x7202932b3be70edf0657d5bada261d610e0d7db9|2026-12-31": {
+      "fromAddress": "0x7202932b3be70edf0657d5bada261d610e0d7db9",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x0000000071727de22e5e9d8baf0edac6f37da032"
+      ],
+      "count": 2,
+      "lastTs": 1798709956
+    },
+    "0x126cb3279de3e3816d51b084881bae6e5ecfbaeb|2026-12-31": {
+      "fromAddress": "0x126cb3279de3e3816d51b084881bae6e5ecfbaeb",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x4fc3a54cb4f971d8225c7c11e1546bd1998909ab"
+      ],
+      "count": 1,
+      "lastTs": 1798709955
+    },
+    "0x332ee6d5341f0bd3c69f259e164eef5eab6530e2|2026-12-31": {
+      "fromAddress": "0x332ee6d5341f0bd3c69f259e164eef5eab6530e2",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+      ],
+      "count": 1,
+      "lastTs": 1798709955
+    },
+    "0xcb05c44032811b4a5428c4472deb755c3f6c4888|2026-12-31": {
+      "fromAddress": "0xcb05c44032811b4a5428c4472deb755c3f6c4888",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xd5acc829486479bbc01a8930de5d15c76cdb6c5d"
+      ],
+      "count": 1,
+      "lastTs": 1798709954
+    },
+    "0x38bdd89ab8fa1276b2be4e05165d474349330b9c|2026-12-31": {
+      "fromAddress": "0x38bdd89ab8fa1276b2be4e05165d474349330b9c",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x4fc3a54cb4f971d8225c7c11e1546bd1998909ab"
+      ],
+      "count": 1,
+      "lastTs": 1798709954
+    },
+    "0x3b5d67bf75c137560d18c6bfdca93d4e44ba467e|2026-12-31": {
+      "fromAddress": "0x3b5d67bf75c137560d18c6bfdca93d4e44ba467e",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xbb8dfb63f71b57f72a77e2d66d2c841119eea14c"
+      ],
+      "count": 1,
+      "lastTs": 1798709954
+    },
+    "0xa391de7cdd40be9cd9a38428c5b8d19341d6be2f|2026-12-31": {
+      "fromAddress": "0xa391de7cdd40be9cd9a38428c5b8d19341d6be2f",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x2abf34a51140029a4b67c6dc12a8aba85be0f2b9"
+      ],
+      "count": 1,
+      "lastTs": 1798709953
+    },
+    "0xd0a83b3003897ac86678d6101bcc068cc95d2499|2026-12-31": {
+      "fromAddress": "0xd0a83b3003897ac86678d6101bcc068cc95d2499",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+      ],
+      "count": 1,
+      "lastTs": 1798709953
+    },
+    "0x543a96a9881941c5eb48d5e558af5d3abf3ccd06|2026-12-31": {
+      "fromAddress": "0x543a96a9881941c5eb48d5e558af5d3abf3ccd06",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x2abf34a51140029a4b67c6dc12a8aba85be0f2b9"
+      ],
+      "count": 1,
+      "lastTs": 1798709952
+    },
+    "0x43fb7ba56aa0d6d344e84bb44f25dc224ffbee8e|2026-12-31": {
+      "fromAddress": "0x43fb7ba56aa0d6d344e84bb44f25dc224ffbee8e",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x2abf34a51140029a4b67c6dc12a8aba85be0f2b9"
+      ],
+      "count": 1,
+      "lastTs": 1798709951
+    },
+    "0x69a7d25ad0a2dcdcdd71a5e494bc6195da942b56|2026-12-31": {
+      "fromAddress": "0x69a7d25ad0a2dcdcdd71a5e494bc6195da942b56",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x3ac2103c17164f123f3e4f0467eee77a855f39ff",
+        "0xf2665b130aac25d1b8d5c52808765020a0eb1062",
+        "0x2fb5b336dfc8010128e0df144c213e1d32f44bff",
+        "0x3165ce61c60a1df64298647538411df186e6e841",
+        "0x05dd7329c9d83cecc515d68446abad7e452c343f",
+        "0xf00aa3b9e269a8017286621c510115dc268526d4",
+        "0x24f75b2293f27c595e79f3e1ca53e574a6efc064",
+        "0x55466303106f4fdf4cac8922decc322f49db1b3d",
+        "0x96b6e981b0f9d2db833c2ce06c8cd79329b2d2b4",
+        "0x83284ec422e3b3725a1a7f0990cfbc957909c705"
+      ],
+      "count": 10,
+      "lastTs": 1798709951
+    },
+    "0xb6df5653901e4a4ee54c0b209b9facde27c210f1|2026-12-31": {
+      "fromAddress": "0xb6df5653901e4a4ee54c0b209b9facde27c210f1",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+      ],
+      "count": 1,
+      "lastTs": 1798709951
+    },
+    "0x13e66cba3b61b7f89725416b4a85870ccf01c054|2026-12-31": {
+      "fromAddress": "0x13e66cba3b61b7f89725416b4a85870ccf01c054",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+      ],
+      "count": 1,
+      "lastTs": 1798709951
+    },
+    "0x51e6f49ffb1c35922239de183d53539ab61bd18b|2026-12-31": {
+      "fromAddress": "0x51e6f49ffb1c35922239de183d53539ab61bd18b",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+      ],
+      "count": 5,
+      "lastTs": 1798709951
+    },
+    "0xdd1e4b2da453e5df223c9e1e104d4fc39a20b3bf|2026-12-31": {
+      "fromAddress": "0xdd1e4b2da453e5df223c9e1e104d4fc39a20b3bf",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+      ],
+      "count": 1,
+      "lastTs": 1798709951
+    },
+    "0x0d0707963952f2fba59dd06f2b425ace40b492fe|2026-12-31": {
+      "fromAddress": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+      ],
+      "count": 1,
+      "lastTs": 1798709950
+    },
+    "0x6b0b8080d2c6cebf32621d38ca1d94120b331da2|2026-12-31": {
+      "fromAddress": "0x6b0b8080d2c6cebf32621d38ca1d94120b331da2",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x45e0c0b4faa3e75c2de50ab6857d70ac4daaa364"
+      ],
+      "count": 2,
+      "lastTs": 1798709950
+    },
+    "0x46565eedb0bb948ae787dd105cce300f736da28e|2026-12-31": {
+      "fromAddress": "0x46565eedb0bb948ae787dd105cce300f736da28e",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x00000000005ad9ce1f5035fd62ca96cef16adaaf"
+      ],
+      "count": 2,
+      "lastTs": 1798709950
+    },
+    "0x7034688d7c95e0c9539c167ea2deb523e7f4ecbf|2026-12-31": {
+      "fromAddress": "0x7034688d7c95e0c9539c167ea2deb523e7f4ecbf",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+      ],
+      "count": 1,
+      "lastTs": 1798709950
+    },
+    "0xb94124fb46fdc8a4346d1fea203dc3ef261e449b|2026-12-31": {
+      "fromAddress": "0xb94124fb46fdc8a4346d1fea203dc3ef261e449b",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x0f53bd34212edb71e40a10773e9df4e998ddc822"
+      ],
+      "count": 2,
+      "lastTs": 1798709949
+    },
+    "0xdf6924784eaef90fb78633996b2d204fd2aa3f2d|2026-12-31": {
+      "fromAddress": "0xdf6924784eaef90fb78633996b2d204fd2aa3f2d",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+      ],
+      "count": 1,
+      "lastTs": 1798709949
+    },
+    "0x980dbde8ec2cfebfa46660778afc1cc182eaeada|2026-12-31": {
+      "fromAddress": "0x980dbde8ec2cfebfa46660778afc1cc182eaeada",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x0f53bd34212edb71e40a10773e9df4e998ddc822"
+      ],
+      "count": 3,
+      "lastTs": 1798709948
+    },
+    "0x8589c4d7ad73a71170965bbfe70140bb8ee492d8|2026-12-31": {
+      "fromAddress": "0x8589c4d7ad73a71170965bbfe70140bb8ee492d8",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x45e0c0b4faa3e75c2de50ab6857d70ac4daaa364"
+      ],
+      "count": 1,
+      "lastTs": 1798709948
+    },
+    "0x10b66b4771ccc3cee50d5971524b5bfcd736ca85|2026-12-31": {
+      "fromAddress": "0x10b66b4771ccc3cee50d5971524b5bfcd736ca85",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x45e0c0b4faa3e75c2de50ab6857d70ac4daaa364"
+      ],
+      "count": 2,
+      "lastTs": 1798709948
+    },
+    "0x977fd7cfe42d757aa914098f8a05e0509b40658b|2026-12-31": {
+      "fromAddress": "0x977fd7cfe42d757aa914098f8a05e0509b40658b",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x0f53bd34212edb71e40a10773e9df4e998ddc822"
+      ],
+      "count": 3,
+      "lastTs": 1798709948
+    },
+    "0x0a64948e3bbf047eb0d7be1fcb41ccc3b69ec8ae|2026-12-31": {
+      "fromAddress": "0x0a64948e3bbf047eb0d7be1fcb41ccc3b69ec8ae",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x8c599729fa93b2548d821ea919d98405232fd725"
+      ],
+      "count": 1,
+      "lastTs": 1798709948
+    },
+    "0x992ccc2682c8b714b93f5cff2326919835ee3d78|2026-12-31": {
+      "fromAddress": "0x992ccc2682c8b714b93f5cff2326919835ee3d78",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x2abf34a51140029a4b67c6dc12a8aba85be0f2b9"
+      ],
+      "count": 1,
+      "lastTs": 1798709947
+    },
+    "0xdf2fdfe990885bb5e8847e5c144231852953cc46|2026-12-31": {
+      "fromAddress": "0xdf2fdfe990885bb5e8847e5c144231852953cc46",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xc2be2f77562a6676098e8d363b9d8a33ea009d4e"
+      ],
+      "count": 1,
+      "lastTs": 1798709947
+    },
+    "0xd755685efc73904d8e02c574e3b9fc360b8a6e8a|2026-12-31": {
+      "fromAddress": "0xd755685efc73904d8e02c574e3b9fc360b8a6e8a",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x2abf34a51140029a4b67c6dc12a8aba85be0f2b9"
+      ],
+      "count": 1,
+      "lastTs": 1798709946
+    },
+    "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771|2026-12-31": {
+      "fromAddress": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x208f798b7100cec68e3eaa5c40853ff2eba61ced"
+      ],
+      "count": 1,
+      "lastTs": 1798709945
+    },
+    "0xf253d2dc892f2042238feb4c0244cfa80cf212b5|2026-12-31": {
+      "fromAddress": "0xf253d2dc892f2042238feb4c0244cfa80cf212b5",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+      ],
+      "count": 1,
+      "lastTs": 1798709945
+    },
+    "0xfa1711c6513b09b13ee8aeef0dff266114b4e97c|2026-12-31": {
+      "fromAddress": "0xfa1711c6513b09b13ee8aeef0dff266114b4e97c",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+      ],
+      "count": 1,
+      "lastTs": 1798709945
+    },
+    "0x5a92aba047d7416fd1936e26a701012f166ecd74|2026-12-31": {
+      "fromAddress": "0x5a92aba047d7416fd1936e26a701012f166ecd74",
+      "dayKey": "2026-12-31",
+      "recipients": [
+        "0x18a8e67a4a34fc6e9555c96e23034e67f1e6dd10"
+      ],
+      "count": 1,
+      "lastTs": 1798709944
+    }
+  }
 }
