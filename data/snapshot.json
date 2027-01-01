@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T22:56:05.552Z",
+  "generatedAt": "2027-01-01T03:26:02.847Z",
   "market": {
-    "priceUsd": 0.02425064,
-    "marketCapUsd": 126485862,
-    "volume24hUsd": 29444219,
-    "change1hPct": 1.3105,
-    "change24hPct": -2.96309,
-    "change7dPct": -5.5369
+    "priceUsd": 0.02486854,
+    "marketCapUsd": 129787767,
+    "volume24hUsd": 26925432,
+    "change1hPct": 2.3862,
+    "change24hPct": -4.22426,
+    "change7dPct": -6.1677
   },
   "holders": [
     {
@@ -43,21 +43,21 @@
       "rank": 4,
       "address": "0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
       "label": null,
-      "balanceXpl": 390753894.55519456,
-      "pctSupply": 3.90753895,
-      "txCount": 14456,
+      "balanceXpl": 391037205.6157752,
+      "pctSupply": 3.91037206,
+      "txCount": 14460,
       "explorerUrl": "https://plasmascan.to/address/0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
-      "deltaXpl": 0
+      "deltaXpl": 283311.06058067083
     },
     {
       "rank": 5,
       "address": "0x6100e367285b01f48d07953803a2d8dca5d19873",
       "label": "Plasma: WXPL Token",
-      "balanceXpl": 354724402.7137508,
-      "pctSupply": 3.54724403,
-      "txCount": 226076,
+      "balanceXpl": 353774726.17559355,
+      "pctSupply": 3.53774726,
+      "txCount": 226157,
       "explorerUrl": "https://plasmascan.to/address/0x6100e367285b01f48d07953803a2d8dca5d19873",
-      "deltaXpl": -433963.1683264971
+      "deltaXpl": -949676.5381572247
     },
     {
       "rank": 6,
@@ -107,7 +107,7 @@
       "pctSupply": 1.58354608,
       "txCount": 29992,
       "explorerUrl": "https://plasmascan.to/address/0x8e88826f42a0f5f199a9c91c3798c626326730b4",
-      "deltaXpl": 509.0524300634861
+      "deltaXpl": 0
     },
     {
       "rank": 11,
@@ -160,7 +160,7 @@
       "deltaXpl": 0
     }
   ],
-  "holderDeltaPct": -0.0070379939177148566,
+  "holderDeltaPct": -0.01082053694398823,
   "largeTransfers": [],
   "rewardCandidates": [
     {
@@ -200,8 +200,8 @@
     "notes": [
       "No labeled exchange flow detected in the scanned window."
     ],
-    "priceUsd": 0.02425064
+    "priceUsd": 0.02486854
   },
   "thresholdXpl": 250000,
-  "scannedTxCount": 290
+  "scannedTxCount": 291
 }
