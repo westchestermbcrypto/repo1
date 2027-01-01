@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:26:02.847Z",
+  "generatedAt": "2027-01-01T11:35:11.118Z",
   "holders": [
     {
       "rank": 1,
@@ -32,18 +32,18 @@
       "rank": 4,
       "address": "0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
       "label": null,
-      "balanceXpl": 391037205.6157752,
-      "pctSupply": 3.91037206,
-      "txCount": 14460,
+      "balanceXpl": 392226000.29627526,
+      "pctSupply": 3.92226,
+      "txCount": 14463,
       "explorerUrl": "https://plasmascan.to/address/0xf2b1925c89d253b3103a6b6694681ef9f9864f4f"
     },
     {
       "rank": 5,
       "address": "0x6100e367285b01f48d07953803a2d8dca5d19873",
       "label": "Plasma: WXPL Token",
-      "balanceXpl": 353774726.17559355,
-      "pctSupply": 3.53774726,
-      "txCount": 226157,
+      "balanceXpl": 353365666.38070697,
+      "pctSupply": 3.53365666,
+      "txCount": 226258,
       "explorerUrl": "https://plasmascan.to/address/0x6100e367285b01f48d07953803a2d8dca5d19873"
     },
     {
@@ -120,21 +120,21 @@
     },
     {
       "rank": 14,
+      "address": "0x21f3601d0ba3ff66f77fa3728818febf9d5654f6",
+      "label": null,
+      "balanceXpl": 100848505.38531242,
+      "pctSupply": 1.00848505,
+      "txCount": 270,
+      "explorerUrl": "https://plasmascan.to/address/0x21f3601d0ba3ff66f77fa3728818febf9d5654f6"
+    },
+    {
+      "rank": 15,
       "address": "0xdc78606612d8777fa57439072c9669f92980fbd0",
       "label": null,
       "balanceXpl": 100000000,
       "pctSupply": 1,
       "txCount": 1,
       "explorerUrl": "https://plasmascan.to/address/0xdc78606612d8777fa57439072c9669f92980fbd0"
-    },
-    {
-      "rank": 15,
-      "address": "0x344a8083a88161bb9db4c7053c55e5a1f2a4dac0",
-      "label": null,
-      "balanceXpl": 100000000,
-      "pctSupply": 1,
-      "txCount": 1,
-      "explorerUrl": "https://plasmascan.to/address/0x344a8083a88161bb9db4c7053c55e5a1f2a4dac0"
     }
   ]
 }
