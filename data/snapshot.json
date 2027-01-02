@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-02T00:50:28.337Z",
+  "generatedAt": "2027-01-02T07:21:08.792Z",
   "market": {
-    "priceUsd": 0.02268121,
-    "marketCapUsd": 118320294,
-    "volume24hUsd": 20042823,
-    "change1hPct": 0.9673,
-    "change24hPct": -5.91627,
-    "change7dPct": -9.7984
+    "priceUsd": 0.02258651,
+    "marketCapUsd": 117758823,
+    "volume24hUsd": 21375252,
+    "change1hPct": -0.4987,
+    "change24hPct": -9.47943,
+    "change7dPct": -7.8964
   },
   "holders": [
     {
@@ -43,21 +43,21 @@
       "rank": 4,
       "address": "0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
       "label": null,
-      "balanceXpl": 398505551.2943243,
-      "pctSupply": 3.98505551,
-      "txCount": 14479,
+      "balanceXpl": 408821377.96079236,
+      "pctSupply": 4.08821378,
+      "txCount": 14514,
       "explorerUrl": "https://plasmascan.to/address/0xf2b1925c89d253b3103a6b6694681ef9f9864f4f",
-      "deltaXpl": 6279550.998049021
+      "deltaXpl": 10315826.666468084
     },
     {
       "rank": 5,
       "address": "0x6100e367285b01f48d07953803a2d8dca5d19873",
       "label": "Plasma: WXPL Token",
-      "balanceXpl": 354694415.76299894,
-      "pctSupply": 3.54694416,
-      "txCount": 226364,
+      "balanceXpl": 354671578.6095853,
+      "pctSupply": 3.54671579,
+      "txCount": 226374,
       "explorerUrl": "https://plasmascan.to/address/0x6100e367285b01f48d07953803a2d8dca5d19873",
-      "deltaXpl": 1630202.6118486524
+      "deltaXpl": -22837.153413653374
     },
     {
       "rank": 6,
@@ -85,7 +85,7 @@
       "label": "Binance 28",
       "balanceXpl": 234945724.18084702,
       "pctSupply": 2.34945724,
-      "txCount": 104,
+      "txCount": 106,
       "explorerUrl": "https://plasmascan.to/address/0x5a52e96bacdabb82fd05763e25335261b270efcb",
       "deltaXpl": 0
     },
@@ -160,7 +160,7 @@
       "deltaXpl": 0
     }
   ],
-  "holderDeltaPct": 0.12844360880212652,
+  "holderDeltaPct": 0.16692969833012689,
   "largeTransfers": [],
   "rewardCandidates": [
     {
@@ -200,7 +200,7 @@
     "notes": [
       "No labeled exchange flow detected in the scanned window."
     ],
-    "priceUsd": 0.02268121
+    "priceUsd": 0.02258651
   },
   "thresholdXpl": 250000,
   "scannedTxCount": 300
